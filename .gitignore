@@ -11,3 +11,8 @@ device_bridge/test_click.py.DS_Store
 __pycache__/
 *.pyc
 .idea/
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+.venv/
